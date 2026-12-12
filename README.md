@@ -1,5 +1,7 @@
 # `@askrjs/orm`
 
+> **Archived.** Development has moved to [askrjs/askr/packages/orm](https://github.com/askrjs/askr/tree/main/packages/orm). Please open [issues](https://github.com/askrjs/askr/issues) and [pull requests](https://github.com/askrjs/askr/pulls) there.
+
 SQL-shaped data access for PostgreSQL 16–18 and SQLite on Node 24 or newer.
 
 This package keeps a deliberately narrow surface: it has no identity map, lazy
